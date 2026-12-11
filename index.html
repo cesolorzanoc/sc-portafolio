@@ -29,7 +29,8 @@ b,h2,h3,.bold{font-weight:700}
 /* hero: 994 px de diseño */
 .hero{position:relative;height:99.4rem;color:#fff}
 .hero>.g{height:100%}
-.nav{position:absolute;top:7rem;left:0;right:.2rem;display:flex;gap:3rem;font-weight:700}
+.nav{position:absolute;top:6.5rem;left:0;right:.2rem;display:flex;align-items:center;gap:3rem;font-weight:700}
+.nav .lg{display:block;margin-right:.6rem}.nav .lg img{display:block;height:2.4rem;width:auto;opacity:.95}
 .nav .r{margin-left:auto}
 .tx{position:absolute;left:0;top:39.2rem;width:47.5rem}
 .tx .h{font-weight:700;line-height:1.2}
@@ -92,7 +93,7 @@ footer .f3>*{margin-left:2.4rem}
 @media(max-width:600px){
  html{font-size:calc(100vw / 39)}
  .hero{height:calc(100svh - 5.5rem);min-height:62rem}
- .nav{gap:2rem}.nav .r{display:none}
+ .nav{gap:1.5rem}.nav .r{display:none}.nav .lg{margin-right:.2rem}.nav .lg img{height:2.1rem}
  .g{width:auto;margin:0 2.2rem}
  .tx{top:auto;bottom:3rem;width:100%}
  .cta{width:100%}
@@ -116,7 +117,7 @@ footer .f3>*{margin-left:2.4rem}
 <div class="top" id="top">Disponibilidad limitada para 2027</div>
 <div class="wrap" id="sitio">
  <header class="hero"><div class="g">
-  <nav class="nav"><a href="#portafolio" data-j="portafolio">Portafolio</a><a href="#nosotros" data-j="nosotros">Nosotros</a><a href="#faq" data-j="faq">FAQs</a><a href="#contacto" data-j="contacto">Contacto</a><a class="r" href="https://scphoto.mx">SC Photo Weddings</a></nav>
+  <nav class="nav"><a class="lg" href="#top" data-j="top" aria-label="SC Photo Weddings"><img src="img/sc_logo.png" alt="SC"></a><a href="#portafolio" data-j="portafolio">Portafolio</a><a href="#nosotros" data-j="nosotros">Nosotros</a><a href="#faq" data-j="faq">FAQs</a><a href="#contacto" data-j="contacto">Contacto</a><a class="r" href="https://scphoto.mx">SC Photo Weddings</a></nav>
   <div class="tx">
    <p class="h">Fotografía y<br>cine de bodas</p>
    <p class="h" id="para" style="display:none;margin-top:1.4rem"></p>
