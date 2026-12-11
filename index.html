@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<base target="_top">
+<meta property="og:title" content="SC Photo Weddings · Portafolio">
+<meta property="og:description" content="Fotografía y cine de bodas.">
+<title>SC Photo · Portafolio</title>
+<meta name="claude:search" content="Portafolio de bodas de SC Photo Weddings en estilo suizo minimalista: video de fondo fijo en blanco y negro desenfocado, una sección blanca con preguntas frecuentes, testimonios y nosotros, y una sección negra con las bodas de cine y de fotografía, cada una con una vista previa cuadrada en blanco y negro. Se puede personalizar con el nombre de la pareja que lo recibe.">
+<style>
+/* Lienzo de diseño: 1024 px. 1rem = 10 px de diseño; todo escala en proporción al ancho. */
+:root{--f:"Helvetica Neue",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{font-size:10px;scroll-behavior:smooth}
+@media(max-width:1023px){html{font-size:calc(100vw / 102.4)}}
+.g{position:relative;width:98rem;margin:0 auto}
+body{margin:0;background:#000;color:#000;font:400 1.2rem/1.4 var(--f);text-transform:uppercase;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+img,video{display:block}
+p,h2,h3{margin:0;font-size:inherit}
+b,h2,h3,.bold{font-weight:700}
+.sp{height:1.4em}
+/* fondo fijo */
+.bg{position:fixed;inset:0;z-index:0;overflow:hidden;background:#555}
+.bg video{position:absolute;inset:-6%;width:112%;height:112%;object-fit:cover;filter:grayscale(1) blur(1.4rem) brightness(.92)}
+.top{position:sticky;top:0;z-index:10;height:5.5rem;display:flex;align-items:center;justify-content:center;background:#fff;font-weight:700}
+.wrap{position:relative;z-index:1}
+/* hero: 994 px de diseño */
+.hero{position:relative;height:99.4rem;color:#fff}
+.nav{position:absolute;top:7rem;left:0;right:.2rem;display:flex;gap:3rem;font-weight:700}
+.nav .r{margin-left:auto}
+.tx{position:absolute;left:0;top:39.2rem;width:47.5rem}
+.tx .h{font-weight:700;line-height:1.2}
+.tx p{line-height:1.4}
+.cta{display:flex;align-items:center;justify-content:center;width:34.9rem;height:3rem;background:#fff;color:#000;text-decoration:none;border:1px solid #000;font:400 1.2rem var(--f);text-transform:uppercase;margin:2.4rem 0 2.6rem;cursor:pointer}
+.tx .lk{display:flex;flex-direction:column;font-weight:700;line-height:1.5}
+.tx .lk a{width:max-content}
+/* blanco */
+.blanco{background:#fff;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:15.3rem 0 15rem}
+.c1,.c2,.c3{width:32.7rem;justify-self:center}
+.c1>*{max-width:27.7rem}
+.faq h2{line-height:1.2;margin-bottom:4.4rem}
+.faq details{border-bottom:1px solid #000;padding-bottom:3.6rem;margin-bottom:2.6rem}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:2rem;font-weight:700;line-height:1.4}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";flex:none;width:1.1rem;height:1.1rem;margin-top:.2rem;border:1px solid #000;border-radius:50%;font:400 1rem/1rem var(--f);text-align:center}
+.faq details[open] summary:after{content:"–"}
+.faq details p{margin-top:1.4rem;line-height:1.4}
+.t{line-height:1.2;margin-bottom:9rem}
+.t p{margin-top:2.9rem}
+.t .tl{margin-top:2.6rem;display:flex;flex-direction:column;gap:.4rem}
+.t .tl a{width:max-content}
+.cp.dk{color:#777}
+.c3 img{width:31.3rem;height:31.4rem;object-fit:cover}
+.c3 .ab{margin-top:4.2rem;line-height:1.4}
+/* negro */
+.negro{background:#000;color:#fff;padding:15.3rem 0 10rem}
+.lab{display:block;margin:0 0 3.2rem 0;font-weight:700}
+.lab .nota{font-weight:400;margin-top:1.4rem;max-width:47.5rem;line-height:1.4;color:#cfcfcf}
+.lista+.lab{margin-top:6rem}
+.bd{display:flex;margin:0 0 6.7rem 0}
+.sq{position:relative;width:32.3rem;height:32.6rem;flex:none;border:1px solid #777;overflow:hidden;background:#111}
+.sq video,.sq img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
+.sq img{opacity:0;transition:opacity 1.1s ease}.sq img.on{opacity:1}
+.inf{margin-left:1.6rem;width:40rem;display:flex;flex-direction:column;line-height:1.2}
+.inf .n{margin-top:3.2rem}
+.inf .cr{margin-top:auto}
+.inf .go{margin-top:2.6rem;display:flex;flex-direction:column;gap:.4rem;padding-bottom:1rem}
+.inf .go a{width:max-content}
+.cp{background:none;border:0;color:#9a9a9a;font:400 1.1rem var(--f);text-transform:uppercase;text-decoration:underline;text-underline-offset:.25em;cursor:pointer;padding:.3rem 0 .3rem 1rem}
+footer{background:#000;color:#fff;border-top:1px solid #444;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));min-height:82.7rem;position:relative}
+footer .f1{width:20.1rem;justify-self:center;padding-top:9.5rem;line-height:1.4}
+footer .f2{padding:16.4rem 0 0 2.3rem;line-height:1.5}
+footer .f3{border-left:1px solid #444;padding:16.6rem 0 0 .2rem;line-height:1.5}
+footer .f2 b,footer .f3 b{display:block;margin-top:2rem}
+footer .f2 b:first-child,footer .f3 b:first-child{margin-top:0}
+footer .cpy{position:absolute;left:2.3rem;bottom:2.4rem}
+footer .f3>*{margin-left:2.4rem}
+/* creador */
+#crear{display:none;position:relative;z-index:2;background:#fff;min-height:100svh;padding:8rem 2.2rem}
+#crear .in{max-width:44rem;display:flex;flex-direction:column;gap:1rem}
+#crear label{display:flex;gap:1rem;align-items:center;padding:.6rem 0}
+#crear input[type=text]{width:100%;height:4.4rem;border:0;border-bottom:1px solid #000;font:16px var(--f);padding:0;border-radius:0;background:none}
+#crear input[type=checkbox]{width:16px;height:16px;accent-color:#000}
+#out{word-break:break-all;border:1px solid #000;padding:1.2rem;text-transform:none;min-height:4.4rem}
+#crear .cta{background:#000;color:#fff;margin:0}
+.sv{color:#777}
+:focus-visible{outline:1px solid currentColor;outline-offset:3px}
+/* teléfono */
+@media(max-width:600px){
+ html{font-size:calc(100vw / 39)}
+ .hero{height:calc(100svh - 5.5rem);min-height:62rem}
+ .nav{gap:2rem}.nav .r{display:none}
+ .g{width:auto;margin:0 2.2rem}
+ .tx{top:auto;bottom:3rem;width:100%}
+ .cta{width:100%}
+ .blanco{display:flex;flex-direction:column;padding:10rem 2.2rem}
+ .c1>*{max-width:none}
+ .c1,.c2,.c3{width:100%;margin:0 0 8rem}
+ .c3 img{width:100%;height:auto;aspect-ratio:1}
+ .bd{flex-direction:column}
+ .sq{width:100%;height:auto;aspect-ratio:1}
+ .inf{margin:1.6rem 0 0;width:100%}.inf .cr{margin-top:2.6rem}
+ footer{display:flex;flex-direction:column}
+ footer .f1,footer .f2,footer .f3{width:100%;padding:6rem 2.2rem 0;border:0;justify-self:auto}
+ footer .f3>*{margin-left:0}
+ footer .f3{padding-bottom:10rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sq img{transition:none}}
+</style>
+</head>
+<body>
+<div class="bg"><video id="bgv" src="vid/bn_fondo.mp4" autoplay muted loop playsinline preload="auto" poster="img/bn_vale_5.jpg"></video></div>
+<div class="top" id="top">Disponibilidad limitada para 2027</div>
+<div class="wrap" id="sitio">
+ <header class="hero"><div class="g">
+  <nav class="nav"><a href="#portafolio" data-j="portafolio">Portafolio</a><a href="#nosotros" data-j="nosotros">Nosotros</a><a href="#faq" data-j="faq">FAQs</a><a href="#contacto" data-j="contacto">Contacto</a><a class="r" href="https://scphoto.mx">SC Photo Weddings</a></nav>
+  <div class="tx">
+   <p class="h">Fotografía y<br>cine de bodas</p>
+   <p class="h" id="para" style="display:none;margin-top:1.4rem"></p>
+   <div class="sp"></div>
+   <p>Filmar una boda va mucho más allá de capturar lo que sucede ese día. Se trata de conservar las emociones, las historias y los momentos que han construido este instante único en sus vidas.</p>
+   <div class="sp"></div>
+   <p>Ser parte de ese momento es un privilegio, y poder transformarlo en un recuerdo que perdure en el tiempo es un verdadero honor.</p>
+   <div class="sp"></div>
+   <p class="h">Disponibilidad limitada<br>para 2027</p>
+   <a class="cta" href="#portafolio" data-j="portafolio">Ver portafolio</a>
+   <div class="lk"><a href="#portafolio" data-j="portafolio">Portafolio</a><a href="#faq" data-j="faq">FAQs</a></div>
+   <div class="sp"></div>
+   <p class="h">Con base en Guadalajara<br>Disponibles en todo México</p>
+  </div>
+ </div></header>
+
+ <section class="blanco">
+  <div class="c1 faq" id="faq">
+   <h2>Preguntas frecuentes</h2>
+   <div id="faqL"></div>
+  </div>
+  <div class="c2" id="tes"></div>
+  <div class="c3" id="nosotros">
+   <img src="img/bn_sq_about.jpg" alt="Vestido de novia colgado junto a una puerta">
+   <div class="ab">
+    <b>Nosotros</b>
+    <div class="sp"></div>
+    <p>Con base en Guadalajara, México. Enrique Solórzano dirige el video y Pablo Solórzano la fotografía.</p>
+    <div class="sp"></div>
+    <p>Nuestro trabajo nace de una pasión por la precisión, el equilibrio y la belleza de las imágenes bien construidas. Buscamos siempre la armonía entre luz, color, composición y emoción.</p>
+    <div class="sp"></div>
+    <p>El minimalismo es parte fundamental de nuestro proceso: en la simplicidad se encuentra la esencia de los momentos más auténticos.</p>
+    <div class="sp"></div>
+    <p>Una película no solo se ve, se siente.</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="negro" id="portafolio"><div class="g">
+  <div class="lab" id="labV"><b>Cine</b><p class="nota">Las bodas de esta sección son paquete Tequila: teaser, highlights y The Wedding Film, el documental completo por capítulos.<br><br>Holbox reúne la esencia del día en dos videos, el teaser y los highlights, con el mismo cine, color y diseño sonoro.</p></div><div class="lista" id="listaV"></div>
+  <b class="lab" id="labF">Fotografía</b><div class="lista" id="listaF"></div>
+ </div></section>
+
+ <footer id="contacto">
+  <div class="f1"><b>Queremos contar<br>su historia.</b><div class="sp"></div><div class="sp"></div><p>Este es un espacio para ustedes.<br>Cada pareja tiene una historia; cuéntennos la suya.</p><div class="sp"></div><p>Aquí empieza todo.</p><div class="sp"></div><div class="sp"></div><a class="bold" href="#top" data-j="top">Volver arriba</a></div>
+  <div class="f2"><b>Sitio</b><a href="https://scphoto.mx">scphoto.mx</a><b>Ubicación</b><span>Guadalajara, México</span><b>Cobertura</b><span>Todo México</span></div>
+  <div class="f3"><b>Disponibilidad</b><span>Limitada para 2027</span><b>Paquetes</b><span>Foto y video · Solo foto · Solo video</span></div>
+  <span class="cpy">© 2027 SC Photo Weddings</span>
+ </footer>
+</div>
+
+<section id="crear"><div class="in">
+ <b>Crear link para un cliente</b>
+ <p class="sv">Escribe los nombres, marca las bodas que quieres mostrar y copia el final del link.</p>
+ <input type="text" id="cNom" placeholder="Ana y Luis" aria-label="Nombres de los novios">
+ <div id="cBod"></div>
+ <div id="out"></div>
+ <button class="cta" id="cCopy" type="button">Copiar</button>
+ <p class="sv">Pégalo al final del link del portafolio.</p>
+</div></section>
+
+<script>
+{
+const B=[
+ {id:'v-pao',img:'pao',k:'v',n:'Paola & Brando',l:['Paquete Tequila','Editorial · Luz y sombra'],d:'Una película de luz y sombra: arquitectura limpia, siluetas en las escaleras y una fiesta que explota en confeti.',c:[['Planeación','Made']],v:'https://vimeo.com/showcase/12526030',p:'PYB'},
+ {id:'v-erna',img:'erna',k:'v',n:'Erna & Giorgio',l:['Paquete Tequila','Tepoztlán, Morelos',"Jardín 6Loco's"],d:'Del amanecer entre montañas a la pista: sombrillas blancas, humo de color y un documental por capítulos que empieza el día anterior.',c:[['Flores','Greta Dierickx'],['Vestido','Va de Blanco · Saint Bridal Culture'],['DJ','Yaxkin']],v:'https://vimeo.com/showcase/12339390',p:'EYG'},
+ {id:'v-vale',img:'vale',k:'v',n:'Valeria & Joaquín',l:['Paquete Tequila','Minimal · Fine art · Jardín'],d:'Encaje, velo y luz entre los árboles. Una película serena que termina bajo faroles de papel.',c:[],v:'https://vimeo.com/showcase/12503927',p:'VYJ'},
+ {id:'f-emma',img:'emma',k:'f',n:'Emma & Carlos',l:['Editorial · Colonial · Callejoneada'],d:'Retratos editoriales en el jardín, misa en templo colonial y callejoneada por el centro.',c:[],f:'https://scphoto.site/emmaycarlos/'},
+ {id:'f-vale',img:'vale',k:'f',n:'Valeria & Joaquín',l:['Minimal · Fine art · Jardín'],d:'Paredes blancas, un retrato de estudio en pleno jardín y una fiesta bajo los árboles.',c:[],f:'https://www.scphoto.site/valeyjoaquin/'},
+ {id:'f-ashley',img:'ashley',k:'f',n:'Ashley & James',ord:[0,5,4,2,6,3],l:['Boda destino · Tropical'],d:'Palmeras y bugambilias, ballet folklórico, humo de color y fuegos artificiales para cerrar la noche.',c:[['Planeación','Sandra Alas']],f:'https://scphotomx.pixieset.com/ashleyyjames/'}
+];
+const F=[
+ ['¿Qué diferencia hay entre Cabo, Holbox y Tequila?','<b>Cabo · 6 horas.</b> De la sesión a la fiesta. Unas 800 fotos; video teaser de 1 minuto y highlights de 3 a 4 minutos, con una cámara.<br><br><b>Holbox · 10 horas.</b> Desde el getting ready. Unas 1,000 fotos; teaser de 1 a 2 minutos, highlights de 4 a 6 minutos y tomas con drone.<br><br><b>Tequila · 12 horas.</b> El día completo. Unas 1,500 fotos con asistente de iluminación y libro de 10×10; video con dos cámaras, drone, teaser, highlights, vals, entrada y discursos completos, y The Wedding Film.'],
+ ['¿Qué es The Wedding Film?','Es el documental de su boda: de 15 a 20 minutos contados como una película y dividido en capítulos que pueden ver por separado. El prelude con los getting ready, el encuentro, la ceremonia, el cóctel, la entrada, los valses y la noche.<br><br>Lleva el sonido real del día (votos, cartas y discursos), diseño sonoro y color trabajado escena por escena. Viene en el paquete Tequila.'],
+ ['¿Cómo apartamos nuestra fecha?','Con un anticipo de $10,000 MXN y la firma del contrato. La fecha queda reservada solo para ustedes.'],
+ ['¿Pueden contratar solo foto o solo video?','Sí. Además de los paquetes de foto y video, hay paquetes de solo fotografía (Allende, Lagos y Valle) y de solo video (Bacalar, Loreto y Punta).'],
+ ['¿Cuándo nos entregan?','Fotos: preview en 2 semanas y galería completa en 8 semanas. Video: de 3 a 4 meses.'],
+ ['¿Podemos tener un video antes?','Sí, con el Teaser Express. Es un extra distinto al teaser del paquete y se entrega en pocas semanas.'],
+ ['¿Viajan fuera de Guadalajara?','Sí. Tenemos base en Guadalajara y estamos disponibles en todo México.']
+];
+const T=[
+ ['Juan & Shaira','Zapopan, México','Lo que entregaron superó por mucho cualquier expectativa que pudiéramos haber tenido. No exageramos al decir que fueron la mejor inversión de toda la boda. Es evidente que aman lo que hacen y que ponen el alma en cada proyecto.',[]],
+ ['Erna & Giorgio','Tepoztlán, Morelos','Estamos impactados. ¡Están increíbles, qué tomas! Llevamos horas viéndolas; neta captaron cada momento.',[['Ver película','https://vimeo.com/showcase/12339390','EYG'],['Ver fotos','https://scphotomx.pixieset.com/ernaygiorgio/']]],
+ ['Willy Budib','Wedding planner · Boda de Sofía & Eduardo','Por fin lo pude ver en mi pantalla. Está espectacular: las tomas, el sonido… En serio me sorprendí y se me puso la piel chinita.',[['Ver película','https://vimeo.com/showcase/12519489']]],
+ ['Bere & Carlos','Guadalajara, México','Cero nos dimos cuenta de que estaban ahí, de lo bien que nos la pasamos y de lo natural que salió todo. Recomendados mil por ciento.',[]],
+ ['Estibaliz & Carlos','Foto y video','Todo quedó precioso. Nos emocionó tanto que haremos una sesión con amigos y familia para disfrutar todos juntos del contenido. Siempre los recomendaremos.',[['Ver película','https://vimeo.com/showcase/12272782','EYC'],['Ver fotos','https://scphotomx.pixieset.com/estibalizycarlos/']]],
+ ['Eli & Beto','Foto y video','El diseño del audio 10/10, la calidad está en otro nivel. Y si ese es el preview, no quiero saber el final.',[['Ver película','https://vimeo.com/1190295334/18cb14dd9d'],['Ver fotos','https://scphotomx.pixieset.com/eliybeto/']]]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('faqL').innerHTML=F.map((x,i)=>`<details><summary>${String(i+1).padStart(3,'0')}. ${x[0]}</summary><p>${x[1]}</p></details>`).join('');
+document.getElementById('tes').innerHTML=T.map(x=>`<div class="t"><b>${esc(x[0])}</b><br>${esc(x[1])}<p>“${esc(x[2])}”</p>${x[3].length?`<div class="tl">${x[3].map(l=>`<a href="${l[1]}">${esc(l[0])}</a>${l[2]?`<span>Contraseña: ${l[2]}<button class="cp dk" type="button" data-p="${l[2]}">Copiar</button></span>`:''}`).join('')}</div>`:''}</div>`).join('');
+const sq=b=>b.k==='v'?`<video src="vid/hq_${b.img}.mp4" muted loop playsinline preload="metadata" poster="img/hq_${b.img}_p.jpg" aria-label="${esc(b.n)}"></video>`:(b.ord||[0,1,4,2,6,3]).map((i,j)=>`<img src="img/bn_${b.img}_${i}.jpg" alt="${j?'':esc(b.n)}" loading="lazy"${j?'':' class="on"'}>`).join('');
+const card=b=>`<article class="bd" id="${b.id}">
+ <div class="sq">${sq(b)}</div>
+ <div class="inf">
+  <b>${esc(b.n)}</b>
+  <div class="n">${b.l.map(x=>`<div>${esc(x)}</div>`).join('')}<div class="sp"></div><p>${esc(b.d)}</p></div>
+  <div class="cr">${b.c.map(x=>`<div>${esc(x[0])}. ${esc(x[1])}</div>`).join('')}</div>
+  <div class="go">${b.k==='v'?`<a href="${b.v}">Ver película</a><span>Contraseña: ${b.p}<button class="cp" type="button" data-p="${b.p}">Copiar</button></span>`:`<a href="${b.f}">Ver galería</a>`}</div>
+ </div>
+</article>`;
+const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting&&!red){v.play().catch(()=>{})}else v.pause()}),{rootMargin:'120px'});
+let tm;
+function anim(){clearInterval(tm);document.querySelectorAll('.sq video').forEach(v=>io.observe(v));if(red)return;tm=setInterval(()=>{document.querySelectorAll('.sq').forEach(s=>{const im=s.querySelectorAll('img');if(im.length<2)return;const r=s.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;let i=[...im].findIndex(x=>x.classList.contains('on'));im[i].classList.remove('on');im[(i+1)%im.length].classList.add('on')})},1400)}
+if(red)document.getElementById('bgv').pause();
+const cap=s=>s.split(' ').map(w=>w==='y'?w:w.charAt(0).toUpperCase()+w.slice(1)).join(' ');
+function render(){
+ const h=decodeURIComponent(location.hash.slice(1));
+ const sitio=document.getElementById('sitio'),crear=document.getElementById('crear');
+ if(h==='crear'){sitio.style.display='none';crear.style.display='block';return}
+ sitio.style.display='';crear.style.display='none';
+ let lista=B,para='';
+ if(h.indexOf('para-')===0){const pr=h.split('--');para=cap(pr[0].slice(5).replace(/-/g,' ').trim());const ids=pr.slice(1);if(ids.length){const f=B.filter(b=>ids.includes(b.id));if(f.length)lista=f}}
+ const pe=document.getElementById('para'),top=document.getElementById('top');
+ if(para){const nm=para.replace(/ y /g,' & ');pe.textContent='Preparado para '+nm;pe.style.display='block';top.textContent='Preparado para '+nm}else{pe.style.display='none';top.textContent='Disponibilidad limitada para 2027'}
+ for(const [k,el,lb] of [['v','listaV','labV'],['f','listaF','labF']]){const L=lista.filter(b=>b.k===k);document.getElementById(el).innerHTML=L.map(card).join('');document.getElementById(el).style.display=document.getElementById(lb).style.display=L.length?'':'none'}
+ anim();
+}
+document.addEventListener('click',e=>{
+ const c=e.target.closest('.cp');
+ if(c){navigator.clipboard.writeText(c.dataset.p).then(()=>{c.textContent='Copiada'},()=>{c.textContent='Cópiala a mano'});return}
+ const j=e.target.closest('[data-j]');
+ if(j){e.preventDefault();if(j.dataset.j==='top')window.scrollTo({top:0,behavior:'smooth'});else{const t=document.getElementById(j.dataset.j);if(t)window.scrollTo({top:t.getBoundingClientRect().top+scrollY-document.getElementById('top').offsetHeight,behavior:'smooth'})}}
+});
+const cB=document.getElementById('cBod'),cN=document.getElementById('cNom'),out=document.getElementById('out');
+cB.innerHTML=B.map(b=>`<label><input type="checkbox" value="${b.id}" checked>${b.k==='v'?'Cine':'Foto'} · ${esc(b.n)}</label>`).join('');
+const slug=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/&/g,' y ').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+function upd(){const ids=[...cB.querySelectorAll('input:checked')].map(i=>i.value);const n=slug(cN.value);out.textContent=n?'#para-'+n+(ids.length&&ids.length<B.length?'--'+ids.join('--'):''):'Escribe los nombres de los novios'}
+cN.addEventListener('input',upd);cB.addEventListener('change',upd);upd();
+document.getElementById('cCopy').addEventListener('click',e=>{const t=out.textContent;if(t[0]!=='#')return;navigator.clipboard.writeText(t).then(()=>{e.target.textContent='Copiado'},()=>{e.target.textContent='Cópialo a mano'})});
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h==='crear'||h.indexOf('para-')===0||h==='')render()});
+render();
+}
+</script>
+</body>
+</html>
